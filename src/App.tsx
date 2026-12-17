@@ -8,6 +8,7 @@ function App() {
   return (
     <>
       <h1>你好啊</h1>
+      <h2>你好·</h2>
     </>
   )
 }
